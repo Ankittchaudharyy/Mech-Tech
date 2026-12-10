@@ -46,7 +46,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '05',
             photo: 'yes',
             svgType: 'benchtop-stripper',
-            image: null,
+            image: '/images/me-90t-plus.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-cutting-stripping',
             specs: {
@@ -74,7 +74,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '06',
             photo: 'yes',
             svgType: 'benchtop-stripper',
-            image: null,
+            image: '/images/ME-90AS.png',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-cutting-stripping',
             specs: {
@@ -102,7 +102,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '07',
             photo: 'yes',
             svgType: 'benchtop-stripper',
-            image: null,
+            image: '/images/ME-90K.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-cutting-stripping',
             specs: {
@@ -126,7 +126,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '08',
             photo: 'yes',
             svgType: 'benchtop-stripper',
-            image: null,
+            image: '/images/ME-90L.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-cutting-stripping',
             specs: {
@@ -150,7 +150,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '09',
             photo: 'yes',
             svgType: 'pneumatic-stripper',
-            image: null,
+            image: '/images/ME-3F.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-cutting-stripping',
             specs: {
@@ -172,7 +172,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '10',
             photo: 'yes',
             svgType: 'pneumatic-stripper',
-            image: null,
+            image: '/images/ME-310,315.webp',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-cutting-stripping',
             specs: {
@@ -217,7 +217,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '12',
             photo: 'yes',
             svgType: 'benchtop-stripper',
-            image: null,
+            image: '/images/ME-382T+.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-cutting-stripping',
             specs: {
@@ -246,7 +246,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '14',
             photo: 'yes',
             svgType: 'benchtop-stripper',
-            image: null,
+            image: '/images/ME-90E+S.jpeg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-cutting-stripping',
             specs: {
@@ -298,7 +298,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '29',
             photo: 'yes',
             svgType: 'coaxial-machine',
-            image: null,
+            image: '/images/ME-9600S.png',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-cutting-stripping',
             specs: {
@@ -381,7 +381,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '02',
             photo: 'yes',
             svgType: 'crimper-tower',
-            image: null,
+            image: '/images/ME-02B.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-crimping',
             specs: {
@@ -406,7 +406,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '03',
             photo: 'yes',
             svgType: 'tinning-cabin',
-            image: null,
+            image: '/images/ME-03E.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-crimping',
             specs: {
@@ -432,7 +432,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '13',
             photo: 'yes',
             svgType: 'crimper-tower',
-            image: null,
+            image: '/images/ME-650.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-crimping',
             specs: {
@@ -466,7 +466,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '10',
             photo: 'yes',
             svgType: 'pneumatic-stripper',
-            image: null,
+            image: '/images/ME-3,4FN.avif',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-twisting-tying',
             specs: {
@@ -488,7 +488,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '21',
             photo: 'yes',
             svgType: 'twister-machine',
-            image: null,
+            image: '/images/ME-10,20,50.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-twisting-tying',
             specs: {
@@ -508,7 +508,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '26',
             photo: 'yes',
             svgType: 'twister-machine',
-            image: null,
+            image: '/images/ME-60B.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-twisting-tying',
             specs: {
@@ -529,7 +529,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '27',
             photo: 'yes',
             svgType: 'twister-machine',
-            image: null,
+            image: '/images/ME-100.png',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-twisting-tying',
             specs: {
@@ -552,7 +552,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '20',
             photo: 'yes',
             svgType: 'crimper-tower',
-            image: null,
+            image: '/images/ME-60A.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-twisting-tying',
             specs: {
@@ -585,7 +585,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '25',
             photo: 'yes',
             svgType: 'twister-machine',
-            image: null,
+            image: '/images/ME-303.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'cable-taping-wrapping',
             specs: {
@@ -611,7 +611,8 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogPage: 6,
             catalogNumber: '15',
             photo: 'no',
-            image: null,
+            // NOTE: screenshot me file ka naam truncate tha ("ME-2.0T...png"), poora naam check karke yahan sahi kar lena
+            image: '/images/ME-2.0T,3.0T,4.0T.png',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'terminal-connector-processing',
             specs: {
@@ -633,7 +634,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '16',
             photo: 'yes',
             svgType: 'pneumatic-crimper',
-            image: null,
+            image: '/images/ME-5-4.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'terminal-connector-processing',
             specs: {
@@ -654,7 +655,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '17',
             photo: 'yes',
             svgType: 'pneumatic-crimper',
-            image: null,
+            image: '/images/ME-6-4.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'terminal-connector-processing',
             specs: {
@@ -675,7 +676,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '18',
             photo: 'yes',
             svgType: 'pneumatic-crimper',
-            image: null,
+            image: '/images/ME-9-4.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'terminal-connector-processing',
             specs: {
@@ -731,7 +732,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '22',
             photo: 'yes',
             svgType: 'pull-tester',
-            image: null,
+            image: '/images/ME-50A,D.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'wire-harness-testing',
             specs: {
@@ -780,7 +781,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '23',
             photo: 'yes',
             svgType: 'terminal-press',
-            image: null,
+            image: '/images/ME-04A.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'ultrasonic-wire-splicing',
             specs: {
@@ -802,7 +803,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '24',
             photo: 'yes',
             svgType: 'terminal-press',
-            image: null,
+            image: '/images/ME-04B,C.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'ultrasonic-wire-splicing',
             specs: {
@@ -842,7 +843,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogNumber: '19',
             photo: 'yes',
             svgType: 'benchtop-stripper',
-            image: null,
+            image: '/images/ME-90S.jpg',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'cable-wire-processing',
             specs: {
@@ -894,7 +895,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogPage: 10,
             photo: 'yes',
             svgType: 'feeder-stand',
-            image: null,
+            image: '/images/ME-100,200.png',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'auxiliary-equipment',
             specs: null,
@@ -908,7 +909,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             catalogPage: 10,
             photo: 'yes',
             svgType: 'feeder-stand',
-            image: null,
+            image: '/images/ME-100,200.png',
             categoryId: 'wire-harness-machines',
             subcategoryId: 'auxiliary-equipment',
             specs: null,
@@ -997,7 +998,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             name: 'Infrared Conveyor Reflow Oven',
             inCatalog: true,
             photo: 'yes',
-            image: '/images/reflow-oven-conveyor.jpg',
+            image: '/images/reflow-oven.jpg',
             categoryId: 'smt-machines',
             subcategoryId: 'smt-assembly',
             specs: {
@@ -1193,7 +1194,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             photo: 'yes',
             svgType: 'pcb-cutter',
             group: 'Auto PCB Cutting Machine',
-            image: null,
+            image: '/images/ME-3.png',
             categoryId: 'smt-machines',
             subcategoryId: 'pcb-component-processing',
             specs: {
@@ -1241,7 +1242,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             photo: 'yes',
             svgType: 'pcb-forming',
             group: 'Auto Component Cutting & Forming Machine',
-            image: null,
+            image: '/images/ME-100A,M.png',
             categoryId: 'smt-machines',
             subcategoryId: 'pcb-component-processing',
             specs: {
@@ -1259,7 +1260,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             photo: 'yes',
             svgType: 'pcb-forming',
             group: 'Auto Component Cutting & Forming Machine',
-            image: null,
+            image: '/images/ME-200A.jpg',
             categoryId: 'smt-machines',
             subcategoryId: 'pcb-component-processing',
             specs: {
@@ -1301,7 +1302,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             photo: 'yes',
             svgType: 'pcb-forming',
             group: 'Auto Component Cutting & Forming Machine',
-            image: null,
+            image: '/images/ME-850.jpg',
             categoryId: 'smt-machines',
             subcategoryId: 'pcb-component-processing',
             specs: {
@@ -1321,7 +1322,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             photo: 'shared',
             svgType: 'pcb-forming',
             group: 'Auto Component Cutting & Forming Machine',
-            image: null,
+            image: '/images/ME-507.jpg',
             categoryId: 'smt-machines',
             subcategoryId: 'pcb-component-processing',
             specs: {
@@ -1344,7 +1345,7 @@ export const CATALOG_CATEGORIES: Category[] = [
             photo: 'shared',
             svgType: 'pcb-forming',
             group: 'Auto Component Cutting & Forming Machine',
-            image: null,
+            image: '/images/ME-508U.png',
             categoryId: 'smt-machines',
             subcategoryId: 'pcb-component-processing',
             specs: {
