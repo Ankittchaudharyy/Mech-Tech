@@ -61,7 +61,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   {
     productId: 'wlf-400a',
     badge: 'CATALOG PAGE 11 • ITEM #03',
-    model: 'WLF-400A',
+    model: 'ME-400A',
     title: 'Radial Component Lead Cutting & Forming Machine',
     description:
       'High-speed loose radial component lead cutting & forming machine for 3 - 20 mm pitch with safety enclosure dome, 115kg heavy-duty chassis and automatic feeding.',
